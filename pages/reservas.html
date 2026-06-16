@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservas | QueroSala</title>
+
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+ <aside class="sidebar">
+
+        <div class="logo">
+            <img src="../assets/logo.svg" alt="QueroSala">
+        </div>
+
+        <nav class="menu">
+
+            <a href="../index.html">
+                <i class="fa-solid fa-house"></i>
+                🏠 Dashboard
+
+            </a>
+
+            <a href="reservas.html">
+                <i class="fa-solid fa-calendar-days"></i>
+                Reservas
+            </a>
+
+            <a href="salas.html">
+                <i class="fa-solid fa-building"></i>
+                🏢 Salas
+            </a>
+
+            <a href="clima.html">
+                <i class="fa-solid fa-cloud-sun"></i>
+                Clima
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <main class="content">
+
+        <section class="hero">
+
+            <h1>
+                Gerencie suas reservas 📅
+            </h1>
+
+            <p>
+                Reserve salas de reunião em poucos segundos.
+            </p>
+
+        </section>
+
+        <div class="reserva-layout">
+
+            <div class="form-card">
+
+                <h2>Nova Reserva</h2>
+
+                <form id="formReserva">
+
+                    <div class="form-group">
+                        <label>Sala</label>
+                        <select id="salaId"></select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Data/Hora Início</label>
+
+                        <input
+                                type="datetime-local"
+                                id="inicio"
+                                required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Data/Hora Fim</label>
+
+                        <input
+                                type="datetime-local"
+                                id="fim"
+                                required>
+                    </div>
+
+                    <button
+                            class="btn"
+                            type="submit">
+
+                        Criar Reserva
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div class="info-card">
+
+                <h3>💡 Dica</h3>
+
+                <p>
+
+                    Evite conflitos de agenda verificando
+                    as reservas já existentes antes de criar
+                    uma nova reserva.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <h2 class="section-title">
+            Reservas Existentes
+        </h2>
+
+        <div
+                id="listaReservas"
+                class="grid">
+        </div>
+
+    </main>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/reservas.js"></script>
+
+</body>
+</html>

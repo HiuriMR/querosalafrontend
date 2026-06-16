@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Salas | QueroSala</title>
+
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+
+    <div class="logo">
+        <img src="../assets/logo.svg" alt="QueroSala">
+    </div>
+
+    <nav class="menu">
+
+        <a href="../index.html">
+            🏠 Dashboard
+        </a>
+
+        <a href="reservas.html">
+            📅 Reservas
+        </a>
+
+        <a href="salas.html">
+            🏢 Salas
+        </a>
+
+        <a href="clima.html">
+            🌤 Clima
+        </a>
+
+    </nav>
+
+</aside>
+
+<main class="content">
+
+    <section class="hero">
+
+        <h1>Gestão de Salas 🏢</h1>
+
+        <p>
+            Cadastre, edite e gerencie as salas disponíveis.
+        </p>
+
+    </section>
+
+    <div class="salas-layout">
+
+        <div class="coluna-esquerda">
+
+            <section class="weather-card">
+
+                <h2>
+                    🌤 Clima Atual
+                </h2>
+
+                <div
+                    id="temperaturaSala"
+                    class="weather-temp">
+
+                    --
+
+                </div>
+
+                <div id="ventoSala">
+
+                    --
+
+                </div>
+
+            </section>
+
+            <section class="form-card">
+
+                <h2 id="tituloFormulario">
+
+                    Nova Sala
+
+                </h2>
+
+                <form id="formSala">
+
+                    <input
+                        type="hidden"
+                        id="salaId">
+
+                    <div class="form-group">
+
+                        <label>
+                            Nome
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Capacidade
+                        </label>
+
+                        <input
+                            type="number"
+                            id="capacidade"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Andar
+                        </label>
+
+                        <input
+                            type="number"
+                            id="andar"
+                            required>
+
+                    </div>
+
+                    <button
+                        class="btn"
+                        type="submit">
+
+                        Salvar Sala
+
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+        <div class="coluna-direita">
+
+            <section class="previsao-card-container">
+
+                <div
+                    id="previsao7Dias"
+                    class="previsao-grid">
+
+                </div>
+
+            </section>
+
+            <section class="salas-container">
+
+                <h2>
+
+                    🏢 Salas Cadastradas
+
+                </h2>
+
+                <div
+                    id="listaSalas"
+                    class="grid">
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+
+</main>
+```
+
+</div>
+
+<script src="../js/api.js"></script>
+
+<script src="../js/salas.js"></script>
+
+</body>
+
+</html>

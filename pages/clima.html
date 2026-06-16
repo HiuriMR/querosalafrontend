@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Clima | QueroSala</title>
+
+<link rel="stylesheet" href="../css/reset.css">
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+     <aside class="sidebar">
+
+        <div class="logo">
+            <img src="../assets/logo.svg" alt="QueroSala">
+        </div>
+
+        <nav class="menu">
+
+            <a href="../index.html">
+                <i class="fa-solid fa-house"></i>
+                🏠 Dashboard
+
+            </a>
+
+            <a href="reservas.html">
+                <i class="fa-solid fa-calendar-days"></i>
+                Reservas
+            </a>
+
+            <a href="salas.html">
+                <i class="fa-solid fa-building"></i>
+                🏢 Salas
+            </a>
+
+            <a href="clima.html">
+                <i class="fa-solid fa-cloud-sun"></i>
+                Clima
+            </a>
+
+        </nav>
+
+    </aside>
+
+<main class="content">
+
+    <h1>Clima Atual 🌤️</h1>
+
+    <div class="weather-card">
+
+        <div
+            class="weather-temp"
+            id="temperatura">
+
+            --
+
+        </div>
+
+        <p>
+            Velocidade do vento:
+        </p>
+
+        <h2 id="vento">
+            --
+        </h2>
+
+    </div>
+
+</main>
+
+
+</div>
+
+<script src="../js/api.js"></script>
+
+<script src="../js/clima.js"></script>
+
+</body>
+
+</html>

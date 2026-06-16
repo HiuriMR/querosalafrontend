@@ -1,0 +1,604 @@
+body{
+    /*background: var(--background);*/
+    /*background:rgb(206, 192, 177);*/
+    background:rgb(206, 192, 177);
+    color: var(--text);
+    font-family: Inter, sans-serif;
+}
+
+.layout{
+    display:flex;
+    min-height:100vh;
+}
+
+.sidebar{
+    width:280px;
+    background:rgb(231, 213, 194);
+    border-right:1px solid var(--border);
+    padding:32px 24px;
+    position:sticky;
+    top:0;
+    height:100vh;
+}
+
+.logo{
+    margin-bottom:50px;
+}
+
+.logo img{
+    width:180px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.menu a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    padding:16px;
+
+    border-radius:16px;
+
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:var(--secondary-light);
+    transform:translateX(5px);
+}
+
+.content{
+    flex:1;
+    padding:40px;
+}
+
+.hero{
+    background:
+        linear-gradient(
+        135deg,
+        #7D9D8C,
+        #5F7E6D
+        /*#b39359,background:rgb(238, 208, 173);
+        #5F7E6D*/
+    );
+
+    color:white;
+
+    padding:50px;
+
+    border-radius:32px;
+
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.cards{
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(250px,1fr));
+
+    gap:24px;
+
+    margin-bottom:40px;
+}
+
+.card{
+    background:
+        rgba(255,255,255,.8);
+
+    backdrop-filter:
+        blur(12px);
+
+    border:
+        1px solid rgba(255,255,255,.3);
+
+    border-radius:
+        24px;
+
+    padding:24px;
+
+    box-shadow:
+        0 8px 30px rgba(0,0,0,.05);
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card-number{
+    font-size:42px;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.section-title{
+    margin:40px 0 20px;
+}
+
+.grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(320px,1fr));
+
+    gap:24px;
+}
+
+.room-card{
+    background:white;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 8px 30px rgba(0,0,0,.05);
+
+    transition:.3s;
+}
+
+.room-card:hover{
+    transform:translateY(-5px);
+}
+
+.room-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.room-content{
+    padding:20px;
+}
+
+.room-content h3{
+    margin-bottom:15px;
+}
+
+.room-content p{
+    margin-bottom:10px;
+    color:var(--text-light);
+}
+
+.btn{
+    width:100%;
+    border:none;
+
+    cursor:pointer;
+
+    padding:14px;
+
+    border-radius:14px;
+
+    background:var(--primary);
+
+    color:white;
+
+    margin-top:15px;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    opacity:.9;
+}
+
+.weather-card{
+    background:white;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    box-shadow:
+        0 8px 30px rgba(0,0,0,.05);
+}
+
+.weather-temp{
+    font-size:80px;
+    font-weight:700;
+}
+
+.form-card{
+    background:white;
+
+    padding:24px;
+
+    border-radius:24px;
+
+    box-shadow:
+        0 8px 30px rgba(0,0,0,.05);
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+
+    margin-bottom:16px;
+}
+
+.form-group label{
+    margin-bottom:8px;
+}
+
+.form-group input,
+.form-group select{
+
+    padding:14px;
+
+    border:
+        1px solid var(--border);
+
+    border-radius:12px;
+}
+
+.toast{
+
+    position:fixed;
+
+    top:30px;
+    right:30px;
+
+    padding:16px 24px;
+
+    color:white;
+
+    border-radius:16px;
+
+    z-index:9999;
+}
+
+.toast-success{
+    background:#7D9D8C;
+}
+
+.toast-error{
+    background:#E57373;
+}
+
+footer{
+    margin-top:60px;
+    text-align:center;
+    color:var(--text-light);
+}
+
+@media(max-width:900px){
+
+    .layout{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+}
+
+.reserva-layout{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:24px;
+    margin-bottom:40px;
+}
+
+.info-card{
+    background:rgb(231, 213, 194);
+    border-radius:24px;
+    padding:24px;
+    box-shadow:0 8px 30px rgba(0,0,0,.05);
+}
+
+.info-card h3{
+    margin-bottom:15px;
+}
+
+.info-card p{
+    color:#6B7280;
+    line-height:1.6;
+}
+
+#listaReservas .card h3{
+    margin-bottom:15px;
+    color:#2D3748;
+}
+
+#listaReservas .card strong{
+    display:block;
+    margin-top:5px;
+}
+
+@media(max-width:900px){
+
+    .reserva-layout{
+        grid-template-columns:1fr;
+    }
+
+}
+
+.acoes-reserva{
+    margin-top:20px;
+}
+
+.btn-danger{
+    background:#dc3545;
+}
+
+.btn-danger:hover{
+    background:#bb2d3b;
+}
+
+.acoes{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.btn-danger{
+    background:#dc3545;
+}
+
+.btn-danger:hover{
+    background:#bb2d3b;
+}
+
+.menu a.active{
+    background: var(--secondary-light);
+    font-weight: 600;
+    transform: translateX(5px);
+}
+
+.weather-section{
+    margin-bottom:30px;
+}
+
+.previsao-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(130px,1fr));
+
+    gap:16px;
+
+    margin-bottom:40px;
+}
+
+.previsao-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    text-align:center;
+
+    box-shadow:
+        0 8px 30px rgba(0,0,0,.05);
+
+    transition:.3s;
+}
+
+.previsao-card:hover{
+
+    transform:
+        translateY(-4px);
+}
+
+.previsao-card h3{
+
+    margin-bottom:15px;
+
+    text-transform:capitalize;
+}
+
+.temp-max{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+    color:#E6A23C;
+}
+
+.temp-min{
+
+    color:#7F8C8D;
+}
+
+/* ========================= */
+/* LAYOUT TELA DE SALAS      */
+/* ========================= */
+
+.salas-layout{
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:24px;
+    margin-top:24px;
+    align-items:start;
+}
+
+.coluna-esquerda,
+.coluna-direita{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+}
+
+.weather-card,
+.form-card,
+.previsao-card-container,
+.salas-container{
+    background:white;
+    border-radius:24px;
+    padding:24px;
+    box-shadow:0 8px 30px rgba(0,0,0,.05);
+}
+
+.weather-card{
+    min-height:180px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.weather-temp{
+    font-size:72px;
+    line-height:1;
+}
+
+.previsao-card-container{
+    min-height:180px;
+}
+
+.previsao-card-container h2{
+    margin:0 0 20px 0;
+}
+
+.previsao-grid{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:12px;
+    margin:0;
+}
+
+.previsao-card{
+    background:#f8f9fa;
+    border-radius:16px;
+    padding:16px;
+    text-align:center;
+    box-shadow:none;
+}
+
+.previsao-card h3{
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.temp-max{
+    font-size:18px;
+    font-weight:700;
+    margin-bottom:6px;
+}
+
+.temp-min{
+    font-size:14px;
+}
+
+.form-card{
+    min-height:420px;
+}
+
+.salas-container{
+    min-height:420px;
+}
+
+#listaSalas{
+    display:grid;
+    grid-template-columns:
+        repeat(auto-fill,minmax(280px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+#listaSalas .card{
+    background:#f8f9fa;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,.05);
+}
+
+#listaSalas .card h3{
+    margin-bottom:12px;
+}
+
+#listaSalas .card p{
+    margin-bottom:8px;
+}
+
+@media(max-width:1100px){
+
+    .salas-layout{
+        grid-template-columns:1fr;
+    }
+
+    .previsao-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* ========================= */
+/* CARDS DE SALAS            */
+/* ========================= */
+
+#listaSalas{
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fill,minmax(280px,1fr));
+
+    gap:20px;
+
+    margin-top:20px;
+}
+
+.sala-card{
+    background:#f8f9fa;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,.05);
+
+    display:flex;
+    flex-direction:column;
+}
+
+.sala-card h3{
+    margin-bottom:12px;
+    color:#2D3748;
+}
+
+.sala-card p{
+    margin-bottom:8px;
+    color:#6B7280;
+}
+
+.sala-acoes{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+}
+
+.sala-acoes button{
+    flex:1;
+}
+
+@media(max-width:1100px){
+
+    .salas-layout{
+        grid-template-columns:1fr;
+    }
+
+    .previsao-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>QueroSala</title>
+
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <img src="assets/logo.svg" alt="QueroSala">
+        </div>
+
+        <nav class="menu">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                🏠 Dashboard
+
+            </a>
+
+            <a href="pages/reservas.html">
+                <i class="fa-solid fa-calendar-days"></i>
+                Reservas
+            </a>
+
+            <a href="pages/salas.html">
+                <i class="fa-solid fa-building"></i>
+                🏢 Salas
+            </a>
+
+            <a href="pages/clima.html">
+                <i class="fa-solid fa-cloud-sun"></i>
+                Clima
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <main class="content">
+
+        <section class="hero">
+
+            <h1>
+                Reserve salas com elegância ✨
+            </h1>
+
+            <p>
+                Gestão moderna de salas corporativas.
+            </p>
+
+        </section>
+
+       <section class="cards">
+
+    <div class="card">
+        <p>Salas</p>
+        <div id="totalSalas" class="card-number">--</div>
+    </div>
+
+    <div class="card">
+        <p>Reservas</p>
+        <div id="totalReservas" class="card-number">--</div>
+    </div>
+
+    <div class="card">
+        <p>Capacidade Total</p>
+        <div id="capacidadeTotal" class="card-number">--</div>
+    </div>
+
+    <div class="card">
+        <p>Clima Atual</p>
+
+        <div
+            id="temperaturaDashboard"
+            class="card-number">
+
+            --
+
+        </div>
+
+        <small id="ventoDashboard">
+            --
+        </small>
+    </div>
+
+</section>
+
+        <h2 class="section-title">
+            Salas Disponíveis
+        </h2>
+
+        <section
+            class="grid"
+            id="listaSalas">
+        </section>
+
+        <footer>
+
+            © 2026 QueroSala
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
